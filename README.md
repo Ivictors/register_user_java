@@ -84,3 +84,16 @@ explicitamente para serem executados.
 Não há API HTTP, autenticação, migrações, validação de entrada ou testes de
 integração com banco. O projeto é um exercício de camadas e persistência JDBC,
 não um serviço pronto para produção.
+
+## Padrão de documentação e configuração
+
+Este repositório existe para demonstrar persistência de usuários com Java e JDBC. O README acima apresenta o escopo, a arquitetura e as tecnologias específicas do projeto; esta seção padroniza o ponto de entrada para quem deseja reproduzi-lo localmente.
+
+### Clonar e configurar
+
+~~~powershell
+git clone https://github.com/Ivictors/register_user_java.git
+cd register_user_java
+~~~
+
+Consulte os pré-requisitos e comandos de execução descritos neste README antes de iniciar. Use variáveis de ambiente, arquivos locais ignorados pelo Git e serviços de desenvolvimento para credenciais; não substitua placeholders por segredos no README e não versione chaves, tokens ou senhas.
